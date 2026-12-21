@@ -21,7 +21,7 @@ uniproc-windows-http = { path = "../http" }
 uniproc-windows-rpc = { path = "../rpc" }
 
 windows-service = "0.8.0"
-windows-core = "0.100"
+windows-core = "0.101"
 clap = { version = "4", features = ["derive"] }
 dhat = "0.3.3"
 ctrlc = "3"
